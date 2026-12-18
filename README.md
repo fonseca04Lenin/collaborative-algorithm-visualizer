@@ -1,5 +1,8 @@
 # Algorithm Visualizer
 
+Algorithms like sorting and searching are hard to picture just by reading code. This web app animates them one step at a time. You can play, pause, and step forward or backward, and every step comes with a plain-English explanation of what just happened. It currently covers bubble sort, breadth-first search, and depth-first search.
+
+
 An interactive web application for visualizing algorithm execution step-by-step with auto-generated explanations.
 
 ## Features
